@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fefce8;
+  --foreground: #0a0a0a;
+  --primary: #15803d;
+  --primary-foreground: #ffffff;
+  --secondary: #1a1a1a;
+  --secondary-foreground: #ffffff;
+  --accent: #d9f99d;
+  --muted: #525252;
+
+  --radius: 2rem;
+}
+
+body {
+  background: linear-gradient(135deg, #FFFBCC 0%, #E8F5C8 40%, #86EFAC 100%);
+  color: var(--foreground);
+  min-height: 100vh;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar to match theme */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1a1a1a;
+  border-radius: 5px;
+}
